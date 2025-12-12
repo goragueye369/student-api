@@ -1,0 +1,4 @@
+com\example\studentapi\StudentApiApplication.class
+com\example\studentapi\StudentController.class
+com\example\studentapi\StudentRepository.class
+com\example\studentapi\Student.class
